@@ -41,7 +41,7 @@ An educational technology prototype for exploring student interests and learning
 - [Live Demo](https://mohammadaminzadeh.github.io/talentino/)
 - [Repository](https://github.com/mohammadaminzadeh/talentino)
 
-### BOYS OF FLIGHT (BOF)
+### Boys Of Flight (BOF)
 
 A collaborative 2D arcade game project with a bilingual presentation website.
 
