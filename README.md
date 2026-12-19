@@ -27,22 +27,21 @@ I'm currently strengthening my programming skills and building a solid foundatio
 
 ## Projects
 
-### [Personal Website](https://mohammadaminzadeh.github.io/)
+### Personal Website
 
 A bilingual personal portfolio showcasing my interests, projects, and professional direction.
 
 - [Live Website](https://mohammadaminzadeh.github.io/)
 - [Repository](https://github.com/mohammadaminzadeh/mohammadaminzadeh.github.io)
 
-### [Talentino](https://github.com/mohammadaminzadeh/talentino)
+### Talentino
 
 An educational technology prototype for exploring student interests and learning directions.
 
 - [Live Demo](https://mohammadaminzadeh.github.io/talentino/)
 - [Repository](https://github.com/mohammadaminzadeh/talentino)
 
-### [BOYS OF FLIGHT (BOF)](https://github.com/mohammadaminzadeh/bof)
-
+### BOYS OF FLIGHT (BOF)
 A collaborative 2D arcade game project with a bilingual presentation website.
 
 - [Project Website](https://mohammadaminzadeh.github.io/bof/)
