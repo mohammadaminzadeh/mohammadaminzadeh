@@ -14,7 +14,7 @@ I'm currently strengthening my programming skills and building a solid foundatio
 - **Web Technologies:** HTML, CSS, JavaScript
 - **Development Tools:** Git, GitHub, Visual Studio Code
 - **Areas of Interest:** Artificial Intelligence, Machine Learning, and AI-powered products
-- **Languages:** Persian, English
+- **Languages:** English, Persian
 
 ## Current Focus
 
