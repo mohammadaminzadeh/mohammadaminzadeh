@@ -3,7 +3,7 @@
 
 ### Imagine. Build. Transform.
 
-**Aspiring Software Developer | Python | Technology & Innovation | AI & Data**
+**Aspiring Software Developer | Python | Problem Solving | Technology & Innovation**
 
 I'm interested in software development, with a primary focus on Python, problem-solving, and building useful digital products that solve real-world problems.
 
