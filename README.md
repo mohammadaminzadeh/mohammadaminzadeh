@@ -25,7 +25,7 @@ My long-term goal is to build intelligent, AI-powered products using software, P
 My bilingual personal website and digital portfolio, presenting my interests, projects, and professional direction.
 
 - [Live Website](https://mohammadaminzadeh.github.io/)
-- [Source Code](https://github.com/mohammadaminzadeh/mohammadaminzadeh.github.io)
+- [Repository](https://github.com/mohammadaminzadeh/mohammadaminzadeh.github.io)
 
 ### Talentino
 
