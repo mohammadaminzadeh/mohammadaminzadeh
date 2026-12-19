@@ -1,9 +1,8 @@
-
 # Mohammad Aminzadeh
 
 ### Imagine. Build. Transform.
 
-**Aspiring Software Developer | Python | Problem Solving | Technology & Innovation**
+**Aspiring Software Developer | Python | Technology & Innovation**
 
 I'm interested in software development, with a primary focus on Python, problem-solving, and building useful digital products that solve real-world problems.
 
@@ -15,6 +14,7 @@ I'm currently strengthening my programming skills and building a solid foundatio
 - **Web Technologies:** HTML, CSS, JavaScript
 - **Development Tools:** Git, GitHub, Visual Studio Code
 - **Areas of Interest:** Artificial Intelligence, Machine Learning, and AI-powered products
+- **Languages:** Persian, English
 
 ## Current Focus
 
@@ -42,19 +42,16 @@ An educational technology prototype for exploring student interests and learning
 - [Repository](https://github.com/mohammadaminzadeh/talentino)
 
 ### BOYS OF FLIGHT (BOF)
+
 A collaborative 2D arcade game project with a bilingual presentation website.
 
 - [Project Website](https://mohammadaminzadeh.github.io/bof/)
 - [Repository](https://github.com/mohammadaminzadeh/bof)
 
-*AI tools assisted parts of the development process in these projects. I'm continuously working to strengthen my independent development skills.*
+*Parts of these projects were built with the help of AI tools, and I'm studying their code more deeply to learn how it works.*
 
 ## Connect
 
 - **Email:** [mohammadaminzadehio@gmail.com](mailto:mohammadaminzadehio@gmail.com)
 - **Website:** [mohammadaminzadeh.github.io](https://mohammadaminzadeh.github.io/)
 - **GitHub:** [@mohammadaminzadeh](https://github.com/mohammadaminzadeh)
-
----
-
-*Imagine. Build. Transform.*
