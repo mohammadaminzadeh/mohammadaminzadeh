@@ -3,56 +3,52 @@
 
 ### Imagine. Build. Transform.
 
-**Aspiring Software Developer | Technology & Innovation | AI & Data**
+**Aspiring Software Developer | Python | Technology & Innovation | AI & Data**
 
-I'm interested in software development, technology, and building useful digital products that solve real-world problems.
+I'm interested in software development, with a primary focus on Python, problem-solving, and building useful digital products that solve real-world problems.
 
-I'm currently working with web technologies while learning Python and developing a stronger foundation in programming and software engineering.
+I'm currently strengthening my programming skills and building a solid foundation in software engineering, while exploring the potential of artificial intelligence and intelligent products.
 
-My long-term goal is to build intelligent, AI-powered products using software, Python, and artificial intelligence.
+## Technologies & Tools
 
-## Tech & Tools
-
+- **Primary Programming Language:** Python
 - **Web Technologies:** HTML, CSS, JavaScript
 - **Development Tools:** Git, GitHub, Visual Studio Code
-- **Currently Learning:** Python, Object-Oriented Programming, Data Structures, and Software Engineering Fundamentals
 - **Areas of Interest:** Artificial Intelligence, Machine Learning, and AI-powered products
+
+## Current Focus
+
+- Strengthening Python programming skills
+- Learning Object-Oriented Programming and data structures
+- Studying algorithms and improving problem-solving skills
+- Developing software engineering fundamentals
+- Exploring Artificial Intelligence and Machine Learning
+- Building practical projects and learning through implementation
 
 ## Projects
 
-### Personal Website
+### [Personal Website](https://mohammadaminzadeh.github.io/)
 
-My bilingual personal website and digital portfolio, presenting my interests, projects, and professional direction.
+A bilingual personal portfolio showcasing my interests, projects, and professional direction.
 
 - [Live Website](https://mohammadaminzadeh.github.io/)
 - [Repository](https://github.com/mohammadaminzadeh/mohammadaminzadeh.github.io)
 
-### Talentino
+### [Talentino](https://github.com/mohammadaminzadeh/talentino)
 
-An educational technology prototype exploring student interests and learning directions. Developed with substantial AI assistance.
+An educational technology prototype for exploring student interests and learning directions.
 
 - [Live Demo](https://mohammadaminzadeh.github.io/talentino/)
 - [Repository](https://github.com/mohammadaminzadeh/talentino)
 
-### BOYS OF FLIGHT (BOF)
+### [BOYS OF FLIGHT (BOF)](https://github.com/mohammadaminzadeh/bof)
 
-A collaborative 2D arcade game project accompanied by a bilingual presentation website. Developed through teamwork with AI-assisted contributions.
+A collaborative 2D arcade game project with a bilingual presentation website.
 
 - [Project Website](https://mohammadaminzadeh.github.io/bof/)
 - [Repository](https://github.com/mohammadaminzadeh/bof)
 
-## Currently Learning
-
-- Python
-- Object-Oriented Programming
-- Data Structures and Algorithms
-- Software Engineering Fundamentals
-
-## My Direction
-
-My focus is on building strong programming fundamentals, improving my problem-solving skills, and gradually progressing toward software engineering and AI product development.
-
-I'm particularly interested in turning ideas into practical, intelligent solutions with Python and AI.
+*AI tools assisted parts of the development process in these projects. I'm continuously working to strengthen my independent development skills.*
 
 ## Connect
 
